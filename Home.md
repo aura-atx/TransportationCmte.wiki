@@ -6,6 +6,7 @@ This is a pretty simple Wiki devoted to information for AURA's Transportation Co
    The Transportation Committee meets regularly on the 3rd Friday of the month, at 6pm, at Torchy's downtown.  (110 San Antonio St Unit #120).
 
 ## Transportation meeting links:
+* [CapMetro's Project Connect Events](https://capmetro.org/participate/)
 * [City of Austin's Full Calendar](https://www.austintexas.gov/fullcalendar)  
 * [Austin's Mobility Transformation Advisory Council](http://www.austintexas.gov/department/mobility-transformation-advisory-council)
 * [Austin's Bike Advisory Council](http://www.austintexas.gov/department/bicycle-advisory-council)
