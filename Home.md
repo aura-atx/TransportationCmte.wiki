@@ -3,7 +3,7 @@
 This is a pretty simple Wiki devoted to information for AURA's Transportation Committee.  It has stuff like book recommendations, book summaries, lists of people, events, etc.  
 
 ## Goals
-* Educate committee members, AURA, and the public about transportation
+* [Educate](education) committee members, AURA, and the public about transportation
 * Decide AURA's position on the [Austin's 2020 bond for public transit](bond2020)
 
 ## Regular meetings:
