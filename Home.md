@@ -4,7 +4,7 @@ This is a pretty simple Wiki devoted to information for AURA's Transportation Co
 
 ## Goals
 * [Educate](education) committee members, AURA, and the public about transportation
-* Decide AURA's position on the [Austin's 2020 bond for public transit](bond2020)
+* Recommend a position on [Austin's 2020 bond for public transit](bond2020)
 
 ## Regular meetings:
    The Transportation Committee meets regularly on the 3rd Friday of the month, at 6pm, at Torchy's downtown.  (110 San Antonio St Unit #120).
