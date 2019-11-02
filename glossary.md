@@ -56,6 +56,8 @@
 
 **Stop** - a place where passengers can board or exit a vehicle.  (See Station.)
 
+**Stroad** - a term coined in "Strong Towns".  It is something neither a street (which has a social life) nor a road (which provides efficient transportation).  That is, wide non-highways with stoplights that wreck social aspects and don't move cars quickly.  For example, South Lamar near US290/71/BenWhiteBlvd.
+
 **Transfer** - changing vehicles to continue a trip.  This is the American word - foreigners often use "connection".
 
 **Transfer slip** - a piece of paper that allows a person making a transfer to get on to the next vehicle for free.  Common in the USA.  While these help transfers, the slips are often sold or just given away, reducing fare collections.
