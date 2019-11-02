@@ -1,8 +1,14 @@
 # Glossary
 
+**BRT** - bus rapid transit.
+
+**CBD** - central business district.  It is usually the center of the city.
+
 **Congestion** - delay caused by too many vehicles on the road/line.  (See Friction)
 
-**Connection** - See Transfer
+**Connection** - See Transfer.
+
+**CTRMA** - [Central Texas Regional Mobility Authority](https://www.mobilityauthority.com/).  A political entity overseeing roads, airports, and transit in Travis and Williamson Counties.  It can issue bonds.  Currently handles projects like US183N, US183S, MoPac N, MoPaC S, and US290.  (See TxDOT.)
 
 **Dwell** - time a vehicle is stopped at a station.  This might be to allow passengers to board, exit, or pay their fare.
 
@@ -22,6 +28,10 @@
 
 **Line** - a path and/or its set of stops and/or the set of vehicles traveling on the path.  A line has a name, color, or number to help travelers nagivate.  For example, taking the "red line" or the "801 bus".  
 
+**LRT** - light rail transit.
+
+**PCAN** - Project Connect Ambassador Network.  These are transit activists working with Project Connect.
+
 **Polar grid network** - (See Spiderweb network, you math geek.)
 
 **Pulse** - the timeperiod when many vehicles overlap at a transfer hub at the same time.  Usually, the pulse is long enough for anyone arriving on any vehicle to depart on any other vehicle.  Pulse scheduling is best when vehicle arrival time is predictable, such as with separate and exclusive running ways.
@@ -29,6 +39,8 @@
 **Rapid** - a vehicle (or set of vehicles) that travels a line and stops at regular intervals, and is faster than a local.  The rapid often goes 800m or 1/2 mile between stops, and may skip some local stops.  (See Local and Express.)
 
 **Route** - See Line.
+
+**ROW** - right of way.
 
 **Running way** - the path used by a line.  For example, the tracks used by a train or street used by a bus.
 
@@ -50,4 +62,5 @@
 
 **Transit** - large vehicles that carries many people, from multiple origins, to multiple destinations, for multiple purposes, on a regular schedule.  (This is Jarrett Walker's definition.)
 
+**TxDOT** - Texas Department of Transportation.  Oversees projects like I-35, Loop 360, and RM620.
 
