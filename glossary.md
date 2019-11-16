@@ -16,6 +16,8 @@
 
 **Express** - a vehicle that goes quickly by skipping over large numbers of consecutive stops.  For example, an express might pick up people in a distant suburb and then go directly to downtown, without visiting inner suburban stops.  (See Local and Rapid.)
 
+**Farebox Recovery** - the percentage of costs that is paid for by passengers' fares.  In Austin, farebox recovery is only 6%.  CapMetro gets most of its money from a 1% sales tax.  In larger cities, farebox recovery might be 50%.
+
 **Friction** -  delay caused by individual vehicles, such as parked cars with doors open, stopped delivery vehicles or taxies, slow bikes, etc.
 
 **Frequency** - is how often a vehicle arrives at a stop.  It is often stated as "1 vehicle every 10 minutes".  (Strangely, engineers would call that the period; the frequency is "6 vehicles per 1 hour.)  Jarret Walker considers high frequency to be vital to make a line useful.
@@ -30,11 +32,14 @@
 
 **LRT** - light rail transit.
 
+**MOS** - "Minimal Operable Segment".  The smallest part of a rail line that will be used.  E.g., the part that runs through the densest area.  It might start running while the rest of the line is still being built.
 **PCAN** - Project Connect Ambassador Network.  These are transit activists working with Project Connect.
 
 **Polar grid network** - (See Spiderweb network, you math geek.)
 
 **Pulse** - the timeperiod when many vehicles overlap at a transfer hub at the same time.  Usually, the pulse is long enough for anyone arriving on any vehicle to depart on any other vehicle.  Pulse scheduling is best when vehicle arrival time is predictable, such as with separate and exclusive running ways.
+
+**"Rail Boys"** - Lyndon Henry, David Dobbs, and others rail activists.  They run websites like [Austin Rail Now](https://austinrailnow.com) and [Light Rail Now](https://www.lightrailnow.org). 
 
 **Rapid** - a vehicle (or set of vehicles) that travels a line and stops at regular intervals, and is faster than a local.  The rapid often goes 800m or 1/2 mile between stops, and may skip some local stops.  (See Local and Express.)
 
